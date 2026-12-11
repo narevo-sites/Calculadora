@@ -1,0 +1,20 @@
+
+{
+  "name": "Calculadora",
+  "short_name": "Calculadora",
+  "description": "Calculadora moderna para Android",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171819",
+  "theme_color": "#171819",
+  "icons": [
+    {
+      "src": "Calculadora_icono.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
